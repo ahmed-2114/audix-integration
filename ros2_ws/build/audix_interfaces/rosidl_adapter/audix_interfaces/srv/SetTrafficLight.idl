@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from audix_interfaces/srv/SetTrafficLight.srv
+// generated code does not contain a copyright notice
+
+
+module audix_interfaces {
+  module srv {
+    struct SetTrafficLight_Request {
+      boolean red;
+
+      boolean yellow;
+
+      boolean green;
+    };
+    struct SetTrafficLight_Response {
+      boolean ok;
+
+      string message;
+    };
+  };
+};

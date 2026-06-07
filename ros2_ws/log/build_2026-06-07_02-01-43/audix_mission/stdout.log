@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing audix_mission.egg-info/PKG-INFO
+writing dependency_links to audix_mission.egg-info/dependency_links.txt
+writing entry points to audix_mission.egg-info/entry_points.txt
+writing requirements to audix_mission.egg-info/requires.txt
+writing top-level names to audix_mission.egg-info/top_level.txt
+reading manifest file 'audix_mission.egg-info/SOURCES.txt'
+writing manifest file 'audix_mission.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages/audix-mission.egg-link (link to .)
+Installing ir_safety_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+
+Installed /home/ahmed/audix-integration/ros2_ws/build/audix_mission
+running symlink_data

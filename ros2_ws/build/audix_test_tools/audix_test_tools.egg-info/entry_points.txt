@@ -1,0 +1,3 @@
+[console_scripts]
+gpio_lift_check = audix_test_tools.gpio_lift_check:main
+move_cardinal_check = audix_test_tools.move_cardinal_check:main

@@ -1,0 +1,22 @@
+[1.268s] Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_mission': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_mission/build --no-deps symlink_data
+[1.472s] running develop
+[1.590s] running egg_info
+[1.600s] writing audix_mission.egg-info/PKG-INFO
+[1.600s] writing dependency_links to audix_mission.egg-info/dependency_links.txt
+[1.601s] writing entry points to audix_mission.egg-info/entry_points.txt
+[1.601s] writing requirements to audix_mission.egg-info/requires.txt
+[1.601s] writing top-level names to audix_mission.egg-info/top_level.txt
+[1.622s] reading manifest file 'audix_mission.egg-info/SOURCES.txt'
+[1.623s] writing manifest file 'audix_mission.egg-info/SOURCES.txt'
+[1.636s] running build_ext
+[1.636s] Creating /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages/audix-mission.egg-link (link to .)
+[1.638s] Installing avoidance_mission_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+[1.638s] Installing ir_monitor_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+[1.638s] Installing ir_safety_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+[1.638s] Installing path_runner_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+[1.638s] Installing terminal_move_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+[1.638s] Installing terminal_teleop_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/audix_mission
+[1.638s] 
+[1.638s] Installed /home/ahmed/audix-integration/ros2_ws/build/audix_mission
+[1.638s] running symlink_data
+[1.673s] Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_mission' returned '0': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_mission/build --no-deps symlink_data

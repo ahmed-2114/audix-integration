@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+audix_robot/__init__.py
+audix_robot/esp_uart_bridge_node.py
+audix_robot.egg-info/PKG-INFO
+audix_robot.egg-info/SOURCES.txt
+audix_robot.egg-info/dependency_links.txt
+audix_robot.egg-info/entry_points.txt
+audix_robot.egg-info/requires.txt
+audix_robot.egg-info/top_level.txt
+audix_robot.egg-info/zip-safe
+launch/audix_bridge.launch.py
+resource/audix_robot

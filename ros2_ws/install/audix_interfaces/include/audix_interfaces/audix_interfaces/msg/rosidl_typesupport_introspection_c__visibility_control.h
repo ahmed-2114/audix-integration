@@ -1,0 +1,1 @@
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_typesupport_introspection_c/audix_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_generator_py/audix_interfaces/audix_interfaces_s__rosidl_typesupport_fastrtps_c.so" "TARGETS" "audix_interfaces_s__rosidl_typesupport_fastrtps_c" "DESTINATION" "lib/python3.12/site-packages/audix_interfaces")

@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from audix_interfaces/srv/TwistCommand.srv
+// generated code does not contain a copyright notice
+
+
+module audix_interfaces {
+  module srv {
+    struct TwistCommand_Request {
+      float forward_rpm;
+
+      float strafe_rpm;
+
+      float turn_rpm;
+
+      float timeout_s;
+    };
+    struct TwistCommand_Response {
+      boolean ok;
+
+      string message;
+
+      string raw_json;
+    };
+  };
+};

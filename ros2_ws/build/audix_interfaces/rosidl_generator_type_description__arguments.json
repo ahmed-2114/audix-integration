@@ -1,0 +1,22 @@
+{
+  "package_name": "audix_interfaces",
+  "output_dir": "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_generator_type_description/audix_interfaces",
+  "idl_tuples": [
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:action/LiftMove.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:action/MoveSegment.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:msg/EspTelemetry.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:msg/IrState.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/LiftMoveSteps.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/Move.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/RawCommand.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/SetTrafficLight.idl",
+    "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/TwistCommand.idl"
+  ],
+  "include_paths": [
+    "action_msgs:/opt/ros/jazzy/share/action_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "unique_identifier_msgs:/opt/ros/jazzy/share/unique_identifier_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs"
+  ]
+}

@@ -1,0 +1,12 @@
+int32 steps
+int8 direction
+float32 speed_sps
+---
+bool ok
+string message
+int32 start_position_steps
+int32 end_position_steps
+int32 delta_steps
+---
+int32 remaining_steps
+int32 current_position_steps

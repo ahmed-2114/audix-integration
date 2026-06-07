@@ -1,0 +1,427 @@
+[0.199s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.199s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7d06e5f82510>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d06e6fce570>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d06e6fce570>>, mixin_verb=('build',))
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.246s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ahmed/audix-integration/ros2_ws'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extension 'ignore_ament_install'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extensions ['colcon_pkg']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extension 'colcon_pkg'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extensions ['colcon_meta']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extension 'colcon_meta'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extensions ['ros']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_bringup) by extension 'ros'
+[0.275s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audix_bringup' with type 'ros.ament_python' and name 'audix_bringup'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extension 'ignore'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extension 'ignore_ament_install'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extensions ['colcon_pkg']
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extension 'colcon_pkg'
+[0.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extensions ['colcon_meta']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extension 'colcon_meta'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extensions ['ros']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_hardware) by extension 'ros'
+[0.277s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audix_hardware' with type 'ros.ament_python' and name 'audix_hardware'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_interfaces) by extension 'ros'
+[0.278s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audix_interfaces' with type 'ros.ament_cmake' and name 'audix_interfaces'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extensions ['ignore', 'ignore_ament_install']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extension 'ignore'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extension 'ignore_ament_install'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extensions ['colcon_pkg']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extension 'colcon_pkg'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extensions ['colcon_meta']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extension 'colcon_meta'
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extensions ['ros']
+[0.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_mission) by extension 'ros'
+[0.280s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audix_mission' with type 'ros.ament_python' and name 'audix_mission'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_robot) by extension 'ros'
+[0.281s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audix_robot' with type 'ros.ament_python' and name 'audix_robot'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/audix_test_tools) by extension 'ros'
+[0.282s] DEBUG:colcon.colcon_core.package_identification:Package 'src/audix_test_tools' with type 'ros.ament_python' and name 'audix_test_tools'
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.282s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.305s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 359 installed packages in /opt/ros/jazzy
+[0.306s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.332s] DEBUG:colcon.colcon_core.verb:Building package 'audix_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces', 'merge_install': False, 'path': '/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.332s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'cmake_target' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.333s] DEBUG:colcon.colcon_core.verb:Building package 'audix_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ahmed/audix-integration/ros2_ws/build/audix_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware', 'merge_install': False, 'path': '/home/ahmed/audix-integration/ros2_ws/src/audix_hardware', 'symlink_install': True, 'test_result_base': None}
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'cmake_target' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'cmake_clean_cache' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'cmake_clean_first' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'cmake_force_configure' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'ament_cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'catkin_cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_mission' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.333s] DEBUG:colcon.colcon_core.verb:Building package 'audix_mission' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ahmed/audix-integration/ros2_ws/build/audix_mission', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ahmed/audix-integration/ros2_ws/install/audix_mission', 'merge_install': False, 'path': '/home/ahmed/audix-integration/ros2_ws/src/audix_mission', 'symlink_install': True, 'test_result_base': None}
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'cmake_target' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.333s] DEBUG:colcon.colcon_core.verb:Building package 'audix_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ahmed/audix-integration/ros2_ws/build/audix_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ahmed/audix-integration/ros2_ws/install/audix_robot', 'merge_install': False, 'path': '/home/ahmed/audix-integration/ros2_ws/src/audix_robot', 'symlink_install': True, 'test_result_base': None}
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'cmake_args' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'cmake_target' from command line to 'None'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.333s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_test_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.334s] DEBUG:colcon.colcon_core.verb:Building package 'audix_test_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools', 'merge_install': False, 'path': '/home/ahmed/audix-integration/ros2_ws/src/audix_test_tools', 'symlink_install': True, 'test_result_base': None}
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'cmake_args' from command line to 'None'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'cmake_target' from command line to 'None'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.334s] Level 5:colcon.colcon_core.verb:set package 'audix_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.334s] DEBUG:colcon.colcon_core.verb:Building package 'audix_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ahmed/audix-integration/ros2_ws/build/audix_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup', 'merge_install': False, 'path': '/home/ahmed/audix-integration/ros2_ws/src/audix_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.334s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.335s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.335s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces' with build type 'ament_cmake'
+[0.335s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces'
+[0.339s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.339s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.339s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.346s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ahmed/audix-integration/ros2_ws/build/audix_interfaces -- -j12 -l12
+[0.675s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ahmed/audix-integration/ros2_ws/build/audix_interfaces -- -j12 -l12
+[0.683s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ahmed/audix-integration/ros2_ws/build/audix_interfaces
+[0.802s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_interfaces)
+[0.802s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ahmed/audix-integration/ros2_ws/build/audix_interfaces
+[0.806s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces' for CMake module files
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces' for CMake config files
+[0.808s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_interfaces', 'cmake_prefix_path')
+[0.809s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/cmake_prefix_path.ps1'
+[0.810s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/cmake_prefix_path.dsv'
+[0.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/cmake_prefix_path.sh'
+[0.811s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib'
+[0.811s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_interfaces', 'ld_library_path_lib')
+[0.811s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/ld_library_path_lib.ps1'
+[0.811s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/ld_library_path_lib.dsv'
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/ld_library_path_lib.sh'
+[0.812s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/bin'
+[0.812s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/pkgconfig/audix_interfaces.pc'
+[0.812s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages'
+[0.812s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_interfaces', 'pythonpath')
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/pythonpath.ps1'
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/pythonpath.dsv'
+[0.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/pythonpath.sh'
+[0.813s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/bin'
+[0.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.ps1'
+[0.814s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.dsv'
+[0.815s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.sh'
+[0.815s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.bash'
+[0.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.zsh'
+[0.818s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/colcon-core/packages/audix_interfaces)
+[0.818s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_interfaces)
+[0.818s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces' for CMake module files
+[0.819s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces' for CMake config files
+[0.819s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_interfaces', 'cmake_prefix_path')
+[0.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/cmake_prefix_path.ps1'
+[0.819s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/cmake_prefix_path.dsv'
+[0.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/cmake_prefix_path.sh'
+[0.820s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib'
+[0.820s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_interfaces', 'ld_library_path_lib')
+[0.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/ld_library_path_lib.ps1'
+[0.820s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/ld_library_path_lib.dsv'
+[0.820s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/ld_library_path_lib.sh'
+[0.820s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/bin'
+[0.821s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/pkgconfig/audix_interfaces.pc'
+[0.821s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages'
+[0.821s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_interfaces', 'pythonpath')
+[0.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/pythonpath.ps1'
+[0.821s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/pythonpath.dsv'
+[0.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/hook/pythonpath.sh'
+[0.822s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/bin'
+[0.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.ps1'
+[0.823s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.dsv'
+[0.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.sh'
+[0.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.bash'
+[0.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.zsh'
+[0.824s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/colcon-core/packages/audix_interfaces)
+[0.824s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ahmed/audix-integration/ros2_ws/src/audix_hardware' with build type 'ament_python'
+[0.824s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_hardware', 'ament_prefix_path')
+[0.825s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/hook/ament_prefix_path.ps1'
+[0.825s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/hook/ament_prefix_path.dsv'
+[0.825s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/hook/ament_prefix_path.sh'
+[0.826s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.826s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.827s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ahmed/audix-integration/ros2_ws/src/audix_mission' with build type 'ament_python'
+[0.827s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_mission', 'ament_prefix_path')
+[0.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/hook/ament_prefix_path.ps1'
+[0.829s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/hook/ament_prefix_path.dsv'
+[0.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/hook/ament_prefix_path.sh'
+[0.829s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.829s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.831s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ahmed/audix-integration/ros2_ws/src/audix_robot' with build type 'ament_python'
+[0.831s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_robot', 'ament_prefix_path')
+[0.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/hook/ament_prefix_path.ps1'
+[0.832s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/hook/ament_prefix_path.dsv'
+[0.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/hook/ament_prefix_path.sh'
+[0.833s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.833s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.836s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ahmed/audix-integration/ros2_ws/src/audix_test_tools' with build type 'ament_python'
+[0.836s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_test_tools', 'ament_prefix_path')
+[0.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/hook/ament_prefix_path.ps1'
+[0.837s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/hook/ament_prefix_path.dsv'
+[0.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/hook/ament_prefix_path.sh'
+[0.838s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.838s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.090s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ahmed/audix-integration/ros2_ws/src/audix_mission'
+[1.090s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.090s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.223s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ahmed/audix-integration/ros2_ws/src/audix_hardware'
+[1.223s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.224s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.360s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ahmed/audix-integration/ros2_ws/src/audix_robot'
+[1.360s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.360s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.487s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ahmed/audix-integration/ros2_ws/src/audix_test_tools'
+[1.487s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.487s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.114s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/build --no-deps symlink_data
+[2.116s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_mission': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_mission/build --no-deps symlink_data
+[2.118s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_robot': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_robot/build --no-deps symlink_data
+[2.120s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_hardware': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_hardware/build --no-deps symlink_data
+[2.503s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_test_tools', 'pythonpath_develop')
+[2.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/share/audix_test_tools/hook/pythonpath_develop.ps1'
+[2.504s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools' returned '0': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/build --no-deps symlink_data
+[2.504s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/share/audix_test_tools/hook/pythonpath_develop.dsv'
+[2.505s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_test_tools/share/audix_test_tools/hook/pythonpath_develop.sh'
+[2.505s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools' for CMake module files
+[2.506s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools' for CMake config files
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/lib'
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/bin'
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/lib/pkgconfig/audix_test_tools.pc'
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/lib/python3.12/site-packages'
+[2.508s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_test_tools', 'pythonpath')
+[2.508s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/hook/pythonpath.ps1'
+[2.509s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/hook/pythonpath.dsv'
+[2.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/hook/pythonpath.sh'
+[2.509s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/bin'
+[2.509s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_test_tools)
+[2.510s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/package.ps1'
+[2.510s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/package.dsv'
+[2.510s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/package.sh'
+[2.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/package.bash'
+[2.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/audix_test_tools/package.zsh'
+[2.511s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_test_tools/share/colcon-core/packages/audix_test_tools)
+[2.512s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_mission', 'pythonpath_develop')
+[2.512s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_mission/share/audix_mission/hook/pythonpath_develop.ps1'
+[2.512s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_mission' returned '0': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_mission/build --no-deps symlink_data
+[2.513s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/build/audix_mission/share/audix_mission/hook/pythonpath_develop.dsv'
+[2.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_mission/share/audix_mission/hook/pythonpath_develop.sh'
+[2.513s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission' for CMake module files
+[2.514s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission' for CMake config files
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib'
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/bin'
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/pkgconfig/audix_mission.pc'
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages'
+[2.516s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_mission', 'pythonpath')
+[2.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/hook/pythonpath.ps1'
+[2.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/hook/pythonpath.dsv'
+[2.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/hook/pythonpath.sh'
+[2.517s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/bin'
+[2.517s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_mission)
+[2.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/package.ps1'
+[2.518s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/package.dsv'
+[2.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/package.sh'
+[2.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/package.bash'
+[2.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/audix_mission/package.zsh'
+[2.519s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_mission/share/colcon-core/packages/audix_mission)
+[2.519s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_robot', 'pythonpath_develop')
+[2.519s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_robot/share/audix_robot/hook/pythonpath_develop.ps1'
+[2.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_robot' returned '0': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_robot/build --no-deps symlink_data
+[2.520s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/build/audix_robot/share/audix_robot/hook/pythonpath_develop.dsv'
+[2.520s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_robot/share/audix_robot/hook/pythonpath_develop.sh'
+[2.521s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot' for CMake module files
+[2.521s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot' for CMake config files
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/bin'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/pkgconfig/audix_robot.pc'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/python3.12/site-packages'
+[2.524s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_robot', 'pythonpath')
+[2.524s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/hook/pythonpath.ps1'
+[2.525s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/hook/pythonpath.dsv'
+[2.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/hook/pythonpath.sh'
+[2.526s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/bin'
+[2.526s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_robot)
+[2.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/package.ps1'
+[2.526s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/package.dsv'
+[2.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/package.sh'
+[2.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/package.bash'
+[2.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/audix_robot/package.zsh'
+[2.527s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_robot/share/colcon-core/packages/audix_robot)
+[2.527s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_hardware', 'pythonpath_develop')
+[2.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_hardware/share/audix_hardware/hook/pythonpath_develop.ps1'
+[2.528s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/build/audix_hardware/share/audix_hardware/hook/pythonpath_develop.dsv'
+[2.528s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_hardware' returned '0': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_hardware/build --no-deps symlink_data
+[2.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_hardware/share/audix_hardware/hook/pythonpath_develop.sh'
+[2.529s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware' for CMake module files
+[2.530s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware' for CMake config files
+[2.532s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib'
+[2.532s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/bin'
+[2.532s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/pkgconfig/audix_hardware.pc'
+[2.532s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/python3.12/site-packages'
+[2.532s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_hardware', 'pythonpath')
+[2.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/hook/pythonpath.ps1'
+[2.533s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/hook/pythonpath.dsv'
+[2.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/hook/pythonpath.sh'
+[2.533s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/bin'
+[2.533s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_hardware)
+[2.533s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/package.ps1'
+[2.534s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/package.dsv'
+[2.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/package.sh'
+[2.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/package.bash'
+[2.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/audix_hardware/package.zsh'
+[2.535s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/share/colcon-core/packages/audix_hardware)
+[2.535s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ahmed/audix-integration/ros2_ws/src/audix_bringup' with build type 'ament_python'
+[2.535s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_bringup', 'ament_prefix_path')
+[2.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/hook/ament_prefix_path.ps1'
+[2.536s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/hook/ament_prefix_path.dsv'
+[2.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/hook/ament_prefix_path.sh'
+[2.537s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.537s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.030s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ahmed/audix-integration/ros2_ws/src/audix_bringup'
+[3.030s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.030s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ahmed/audix-integration/ros2_ws/build/audix_bringup': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_robot:/home/ahmed/audix-integration/ros2_ws/install/audix_mission:/home/ahmed/audix-integration/ros2_ws/install/audix_hardware:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/build/audix_robot:/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/build/audix_mission:/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/build/audix_hardware:/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_bringup/build --no-deps symlink_data
+[4.040s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_bringup', 'pythonpath_develop')
+[4.041s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_bringup/share/audix_bringup/hook/pythonpath_develop.ps1'
+[4.041s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ahmed/audix-integration/ros2_ws/build/audix_bringup' returned '0': AMENT_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_robot:/home/ahmed/audix-integration/ros2_ws/install/audix_mission:/home/ahmed/audix-integration/ros2_ws/install/audix_hardware:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ahmed/audix-integration/ros2_ws/build/audix_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/build/audix_robot:/home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/build/audix_mission:/home/ahmed/audix-integration/ros2_ws/install/audix_mission/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/build/audix_hardware:/home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/python3.12/site-packages:/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ahmed/audix-integration/ros2_ws/build/audix_bringup/build --no-deps symlink_data
+[4.042s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/build/audix_bringup/share/audix_bringup/hook/pythonpath_develop.dsv'
+[4.042s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/build/audix_bringup/share/audix_bringup/hook/pythonpath_develop.sh'
+[4.042s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup' for CMake module files
+[4.043s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup' for CMake config files
+[4.045s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/lib'
+[4.045s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/bin'
+[4.045s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/lib/pkgconfig/audix_bringup.pc'
+[4.045s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/lib/python3.12/site-packages'
+[4.045s] Level 1:colcon.colcon_core.shell:create_environment_hook('audix_bringup', 'pythonpath')
+[4.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/hook/pythonpath.ps1'
+[4.046s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/hook/pythonpath.dsv'
+[4.046s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/hook/pythonpath.sh'
+[4.046s] Level 1:colcon.colcon_core.environment:checking '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/bin'
+[4.046s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(audix_bringup)
+[4.046s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/package.ps1'
+[4.047s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/package.dsv'
+[4.047s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/package.sh'
+[4.047s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/package.bash'
+[4.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/audix_bringup/package.zsh'
+[4.048s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ahmed/audix-integration/ros2_ws/install/audix_bringup/share/colcon-core/packages/audix_bringup)
+[4.048s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.048s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.048s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.048s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.055s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.056s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.056s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.057s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[4.057s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.057s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ahmed/audix-integration/ros2_ws/install/local_setup.ps1'
+[4.058s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ahmed/audix-integration/ros2_ws/install/_local_setup_util_ps1.py'
+[4.059s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ahmed/audix-integration/ros2_ws/install/setup.ps1'
+[4.059s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ahmed/audix-integration/ros2_ws/install/local_setup.sh'
+[4.060s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ahmed/audix-integration/ros2_ws/install/_local_setup_util_sh.py'
+[4.060s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ahmed/audix-integration/ros2_ws/install/setup.sh'
+[4.061s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ahmed/audix-integration/ros2_ws/install/local_setup.bash'
+[4.061s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ahmed/audix-integration/ros2_ws/install/setup.bash'
+[4.062s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ahmed/audix-integration/ros2_ws/install/local_setup.zsh'
+[4.062s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ahmed/audix-integration/ros2_ws/install/setup.zsh'

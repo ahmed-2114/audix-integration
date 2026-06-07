@@ -1,0 +1,9 @@
+source;share/audix_hardware/hook/pythonpath.ps1
+source;share/audix_hardware/hook/pythonpath.dsv
+source;share/audix_hardware/hook/pythonpath.sh
+source;share/audix_hardware/hook/ament_prefix_path.ps1
+source;share/audix_hardware/hook/ament_prefix_path.dsv
+source;share/audix_hardware/hook/ament_prefix_path.sh
+source;../../build/audix_hardware/share/audix_hardware/hook/pythonpath_develop.ps1
+source;../../build/audix_hardware/share/audix_hardware/hook/pythonpath_develop.dsv
+source;../../build/audix_hardware/share/audix_hardware/hook/pythonpath_develop.sh

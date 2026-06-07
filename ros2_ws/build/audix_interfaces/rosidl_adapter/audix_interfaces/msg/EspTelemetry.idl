@@ -1,0 +1,65 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from audix_interfaces/msg/EspTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module audix_interfaces {
+  module msg {
+    typedef float float__4[4];
+    typedef int32 int32__4[4];
+    struct EspTelemetry {
+      std_msgs::msg::Header header;
+
+      string mode;
+
+      uint32 seq;
+
+      boolean imu_ok;
+
+      float yaw_deg;
+
+      float raw_yaw_deg;
+
+      float gyro_dps;
+
+      float gyro_filt_dps;
+
+      float forward_cm;
+
+      float strafe_cm;
+
+      float progress_cm;
+
+      float remaining_cm;
+
+      float local_forward_cm;
+
+      float local_strafe_cm;
+
+      uint8 move_phase;
+
+      float move_angle_deg;
+
+      float move_distance_cm;
+
+      float heading_target_deg;
+
+      float heading_error_deg;
+
+      boolean move_done;
+
+      float__4 rpm;
+
+      float__4 target_rpm;
+
+      int32__4 pwm;
+
+      int32__4 raw_encoder_counts;
+
+      int32__4 signed_encoder_counts;
+
+      string raw_json;
+    };
+  };
+};

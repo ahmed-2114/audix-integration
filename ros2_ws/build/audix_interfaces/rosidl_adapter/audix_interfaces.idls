@@ -1,0 +1,9 @@
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:action/LiftMove.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:action/MoveSegment.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:msg/EspTelemetry.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:msg/IrState.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/LiftMoveSteps.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/Move.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/RawCommand.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/SetTrafficLight.idl
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_adapter/audix_interfaces:srv/TwistCommand.idl

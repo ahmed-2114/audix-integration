@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from audix_interfaces/action/LiftMove.action
+// generated code does not contain a copyright notice
+
+
+module audix_interfaces {
+  module action {
+    struct LiftMove_Goal {
+      int32 steps;
+
+      int8 direction;
+
+      float speed_sps;
+    };
+    struct LiftMove_Result {
+      boolean ok;
+
+      string message;
+
+      int32 start_position_steps;
+
+      int32 end_position_steps;
+
+      int32 delta_steps;
+    };
+    struct LiftMove_Feedback {
+      int32 remaining_steps;
+
+      int32 current_position_steps;
+    };
+  };
+};

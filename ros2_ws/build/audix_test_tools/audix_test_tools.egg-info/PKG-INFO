@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: audix-test-tools
+Version: 0.1.0
+Summary: Small ROS 2 test clients for Audix migration checks.
+Maintainer: Audix Team
+Maintainer-email: audix@example.com
+License: MIT

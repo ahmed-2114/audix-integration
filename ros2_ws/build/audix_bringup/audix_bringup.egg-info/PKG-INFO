@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: audix-bringup
+Version: 0.1.0
+Summary: Launch files for the real Audix robot.
+Maintainer: Audix Team
+Maintainer-email: audix@example.com
+License: MIT

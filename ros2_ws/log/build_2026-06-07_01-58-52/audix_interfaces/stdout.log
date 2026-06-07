@@ -1,0 +1,434 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Configuring done (4.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ahmed/audix-integration/ros2_ws/build/audix_interfaces
+[  1%] Generating type hashes for ROS interfaces
+[  1%] Built target ament_cmake_python_symlink_audix_interfaces
+running egg_info
+creating audix_interfaces.egg-info
+writing audix_interfaces.egg-info/PKG-INFO
+writing dependency_links to audix_interfaces.egg-info/dependency_links.txt
+writing top-level names to audix_interfaces.egg-info/top_level.txt
+writing manifest file 'audix_interfaces.egg-info/SOURCES.txt'
+reading manifest file 'audix_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'audix_interfaces.egg-info/SOURCES.txt'
+[  1%] Built target ament_cmake_python_build_audix_interfaces_egg
+[  1%] Built target audix_interfaces__rosidl_generator_type_description
+[  2%] Generating C code for ROS interfaces
+[  2%] Generating C++ code for ROS interfaces
+[  2%] Built target audix_interfaces__cpp
+[  3%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/action/detail/lift_move__functions.c.o
+[  4%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/action/detail/move_segment__description.c.o
+[  5%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/msg/detail/esp_telemetry__type_support.c.o
+[  7%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/msg/detail/ir_state__description.c.o
+[  7%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/action/detail/lift_move__description.c.o
+[  8%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/msg/detail/ir_state__functions.c.o
+[  8%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/action/detail/move_segment__type_support.c.o
+[  9%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/msg/detail/esp_telemetry__description.c.o
+[ 10%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/msg/detail/ir_state__type_support.c.o
+[ 11%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/action/detail/lift_move__type_support.c.o
+[ 12%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/action/detail/move_segment__functions.c.o
+[ 13%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/msg/detail/esp_telemetry__functions.c.o
+[ 14%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/lift_move_steps__description.c.o
+[ 14%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/lift_move_steps__functions.c.o
+[ 15%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/move__description.c.o
+[ 16%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/lift_move_steps__type_support.c.o
+[ 17%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/move__functions.c.o
+[ 18%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/move__type_support.c.o
+[ 19%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/raw_command__functions.c.o
+[ 20%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/raw_command__description.c.o
+[ 21%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/raw_command__type_support.c.o
+[ 21%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/set_traffic_light__description.c.o
+[ 22%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/twist_command__functions.c.o
+[ 24%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/set_traffic_light__type_support.c.o
+[ 24%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/twist_command__description.c.o
+[ 25%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/set_traffic_light__functions.c.o
+[ 26%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_c.dir/rosidl_generator_c/audix_interfaces/srv/detail/twist_command__type_support.c.o
+[ 27%] Linking C shared library libaudix_interfaces__rosidl_generator_c.so
+[ 27%] Built target audix_interfaces__rosidl_generator_c
+[ 29%] Generating C++ type support for eProsima Fast-RTPS
+[ 29%] Generating C type support for eProsima Fast-RTPS
+[ 29%] Generating C++ introspection for ROS interfaces
+[ 30%] Generating C type support dispatch for ROS interfaces
+[ 31%] Generating C++ type support dispatch for ROS interfaces
+[ 32%] Generating C introspection for ROS interfaces
+[ 33%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/action/lift_move__type_support.cpp.o
+[ 34%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/msg/esp_telemetry__type_support.cpp.o
+[ 35%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/srv/lift_move_steps__type_support.cpp.o
+[ 36%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/msg/ir_state__type_support.cpp.o
+[ 37%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/action/move_segment__type_support.cpp.o
+[ 37%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/srv/move__type_support.cpp.o
+[ 38%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/srv/raw_command__type_support.cpp.o
+[ 39%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/srv/set_traffic_light__type_support.cpp.o
+[ 40%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/audix_interfaces/srv/twist_command__type_support.cpp.o
+[ 40%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/msg/ir_state__type_support.cpp.o
+[ 41%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/msg/esp_telemetry__type_support.cpp.o
+[ 42%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/srv/lift_move_steps__type_support.cpp.o
+[ 43%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/srv/move__type_support.cpp.o
+[ 44%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/action/move_segment__type_support.cpp.o
+[ 45%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/action/lift_move__type_support.cpp.o
+[ 46%] Linking CXX shared library libaudix_interfaces__rosidl_typesupport_c.so
+[ 47%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/srv/raw_command__type_support.cpp.o
+[ 48%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/action/detail/lift_move__type_support.cpp.o
+[ 48%] Built target audix_interfaces__rosidl_typesupport_c
+[ 49%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/action/detail/move_segment__type_support.cpp.o
+[ 50%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/action/detail/lift_move__type_support.c.o
+[ 51%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/srv/set_traffic_light__type_support.cpp.o
+[ 52%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/action/detail/move_segment__type_support.c.o
+[ 53%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/audix_interfaces/srv/twist_command__type_support.cpp.o
+[ 53%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/msg/detail/esp_telemetry__type_support.c.o
+[ 54%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/msg/detail/ir_state__type_support.c.o
+[ 55%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/srv/detail/lift_move_steps__type_support.c.o
+[ 56%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/srv/detail/move__type_support.c.o
+[ 58%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/msg/detail/ir_state__type_support.cpp.o
+[ 57%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/msg/detail/esp_telemetry__type_support.cpp.o
+[ 59%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/srv/detail/lift_move_steps__type_support.cpp.o
+[ 60%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/srv/detail/raw_command__type_support.c.o
+[ 61%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/srv/detail/set_traffic_light__type_support.c.o
+[ 62%] Building C object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/audix_interfaces/srv/detail/twist_command__type_support.c.o
+[ 63%] Linking C shared library libaudix_interfaces__rosidl_typesupport_introspection_c.so
+[ 64%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/action/detail/dds_fastrtps/lift_move__type_support.cpp.o
+[ 65%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/srv/detail/move__type_support.cpp.o
+[ 66%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/srv/detail/raw_command__type_support.cpp.o
+[ 67%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/action/detail/dds_fastrtps/move_segment__type_support.cpp.o
+[ 68%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/msg/detail/dds_fastrtps/esp_telemetry__type_support.cpp.o
+[ 69%] Linking CXX shared library libaudix_interfaces__rosidl_typesupport_cpp.so
+[ 69%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/srv/detail/set_traffic_light__type_support.cpp.o
+[ 69%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/action/detail/lift_move__type_support_c.cpp.o
+[ 69%] Built target audix_interfaces__rosidl_typesupport_introspection_c
+[ 70%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/action/detail/move_segment__type_support_c.cpp.o
+[ 71%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/audix_interfaces/srv/detail/twist_command__type_support.cpp.o
+[ 72%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/msg/detail/dds_fastrtps/ir_state__type_support.cpp.o
+[ 73%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/srv/detail/dds_fastrtps/lift_move_steps__type_support.cpp.o
+[ 73%] Built target audix_interfaces__rosidl_typesupport_cpp
+[ 73%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/srv/detail/dds_fastrtps/move__type_support.cpp.o
+[ 74%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/srv/detail/dds_fastrtps/raw_command__type_support.cpp.o
+[ 75%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/srv/detail/dds_fastrtps/set_traffic_light__type_support.cpp.o
+[ 76%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/msg/detail/esp_telemetry__type_support_c.cpp.o
+[ 77%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/msg/detail/ir_state__type_support_c.cpp.o
+[ 78%] Linking CXX shared library libaudix_interfaces__rosidl_typesupport_introspection_cpp.so
+[ 79%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/audix_interfaces/srv/detail/dds_fastrtps/twist_command__type_support.cpp.o
+[ 80%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/srv/detail/lift_move_steps__type_support_c.cpp.o
+[ 81%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/srv/detail/move__type_support_c.cpp.o
+[ 81%] Built target audix_interfaces__rosidl_typesupport_introspection_cpp
+[ 82%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/srv/detail/raw_command__type_support_c.cpp.o
+[ 83%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/srv/detail/set_traffic_light__type_support_c.cpp.o
+[ 83%] Building CXX object CMakeFiles/audix_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/audix_interfaces/srv/detail/twist_command__type_support_c.cpp.o
+[ 84%] Linking CXX shared library libaudix_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[ 85%] Linking CXX shared library libaudix_interfaces__rosidl_typesupport_fastrtps_c.so
+[ 85%] Built target audix_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 85%] Built target audix_interfaces__rosidl_typesupport_fastrtps_c
+[ 85%] Built target audix_interfaces
+[ 86%] Generating Python code for ROS interfaces
+[ 86%] Built target audix_interfaces__py
+[ 87%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/msg/_esp_telemetry_s.c.o
+[ 87%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/action/_move_segment_s.c.o
+[ 88%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/action/_lift_move_s.c.o
+[ 89%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/srv/_raw_command_s.c.o
+[ 90%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/srv/_twist_command_s.c.o
+[ 91%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/srv/_lift_move_steps_s.c.o
+[ 92%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/srv/_set_traffic_light_s.c.o
+[ 93%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/msg/_ir_state_s.c.o
+[ 94%] Building C object CMakeFiles/audix_interfaces__rosidl_generator_py.dir/rosidl_generator_py/audix_interfaces/srv/_move_s.c.o
+[ 94%] Linking C shared library libaudix_interfaces__rosidl_generator_py.so
+[ 94%] Built target audix_interfaces__rosidl_generator_py
+[ 97%] Building C object CMakeFiles/audix_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/audix_interfaces/_audix_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 97%] Building C object CMakeFiles/audix_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/audix_interfaces/_audix_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 97%] Building C object CMakeFiles/audix_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/audix_interfaces/_audix_interfaces_s.ep.rosidl_typesupport_c.c.o
+[100%] Linking C shared module rosidl_generator_py/audix_interfaces/audix_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[100%] Linking C shared module rosidl_generator_py/audix_interfaces/audix_interfaces_s__rosidl_typesupport_introspection_c.so
+[100%] Linking C shared module rosidl_generator_py/audix_interfaces/audix_interfaces_s__rosidl_typesupport_c.so
+[100%] Built target audix_interfaces_s__rosidl_typesupport_c
+[100%] Built target audix_interfaces_s__rosidl_typesupport_fastrtps_c
+[100%] Built target audix_interfaces_s__rosidl_typesupport_introspection_c
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/ament_index/resource_index/rosidl_interfaces/audix_interfaces
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/action/LiftMove.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/action/MoveSegment.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/msg/EspTelemetry.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/msg/IrState.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/LiftMoveSteps.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/Move.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/RawCommand.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/SetTrafficLight.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/TwistCommand.json
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/lift_move.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/move_segment.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/esp_telemetry.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/ir_state.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__functions.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__struct.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__type_support.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/lift_move_steps.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/move.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/raw_command.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/set_traffic_light.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/twist_command.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/library_path.sh
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/library_path.dsv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/lift_move.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/move_segment.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/esp_telemetry.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/ir_state.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__builder.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__struct.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__traits.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__type_support.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/lift_move_steps.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/move.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/raw_command.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/set_traffic_light.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/twist_command.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/lift_move__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/action/detail/move_segment__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/esp_telemetry__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/msg/detail/ir_state__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/lift_move_steps__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/move__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/raw_command__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/set_traffic_light__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/include/audix_interfaces/audix_interfaces/srv/detail/twist_command__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/pythonpath.sh
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/pythonpath.dsv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces-0.1.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces-0.1.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/__init__.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/_audix_interfaces_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/_audix_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/_audix_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/__init__.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/_lift_move.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/_lift_move_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/_move_segment.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/_move_segment_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/audix_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/audix_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/audix_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/__init__.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/_esp_telemetry.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/_esp_telemetry_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/_ir_state.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/_ir_state_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/__init__.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_lift_move_steps.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_lift_move_steps_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_move.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_move_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_raw_command.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_raw_command_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_set_traffic_light.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_set_traffic_light_s.c
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_twist_command.py
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_twist_command_s.c
+-- Up-to-date symlink: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/audix_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/audix_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/audix_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/action/LiftMove.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/action/MoveSegment.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/msg/EspTelemetry.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/msg/IrState.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/LiftMoveSteps.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/Move.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/RawCommand.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/SetTrafficLight.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/TwistCommand.idl
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/action/LiftMove.action
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/action/MoveSegment.action
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/msg/EspTelemetry.msg
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/msg/IrState.msg
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/LiftMoveSteps.srv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/Move.srv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/RawCommand.srv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/SetTrafficLight.srv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/srv/TwistCommand.srv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/ament_index/resource_index/package_run_dependencies/audix_interfaces
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/ament_index/resource_index/parent_prefix_path/audix_interfaces
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/ament_prefix_path.sh
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/path.sh
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/environment/path.dsv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/local_setup.bash
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/local_setup.sh
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/local_setup.zsh
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/local_setup.dsv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.dsv
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/ament_index/resource_index/packages/audix_interfaces
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfacesConfig.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfacesConfig-version.cmake
+-- Symlinking: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/package.xml
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_generator_c.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_c.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_typesupport_cpp.so" to ""
+Listing '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/__init__.py'...
+Listing '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/__init__.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/_lift_move.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/action/_move_segment.py'...
+Listing '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/__init__.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/_esp_telemetry.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/msg/_ir_state.py'...
+Listing '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/__init__.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_lift_move_steps.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_move.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_raw_command.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_set_traffic_light.py'...
+Compiling '/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/python3.12/site-packages/audix_interfaces/srv/_twist_command.py'...
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/lib/libaudix_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/audix_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /home/ahmed/audix-integration/ros2_ws/install/audix_interfaces/share/audix_interfaces/cmake/export_audix_interfaces__rosidl_generator_pyExport-noconfig.cmake

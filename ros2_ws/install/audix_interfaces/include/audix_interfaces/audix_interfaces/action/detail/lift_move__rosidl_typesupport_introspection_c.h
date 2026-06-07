@@ -1,0 +1,1 @@
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_typesupport_introspection_c/audix_interfaces/action/detail/lift_move__rosidl_typesupport_introspection_c.h

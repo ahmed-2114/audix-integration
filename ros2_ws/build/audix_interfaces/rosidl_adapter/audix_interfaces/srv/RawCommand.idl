@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from audix_interfaces/srv/RawCommand.srv
+// generated code does not contain a copyright notice
+
+
+module audix_interfaces {
+  module srv {
+    struct RawCommand_Request {
+      string command;
+
+      float timeout_s;
+
+      boolean wait_for_done;
+    };
+    struct RawCommand_Response {
+      boolean ok;
+
+      string type;
+
+      string result;
+
+      string message;
+
+      string raw_json;
+    };
+  };
+};

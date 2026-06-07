@@ -1,0 +1,1 @@
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/ament_cmake_environment_hooks/local_setup.bash

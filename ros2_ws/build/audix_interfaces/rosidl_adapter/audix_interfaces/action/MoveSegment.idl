@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from audix_interfaces/action/MoveSegment.action
+// generated code does not contain a copyright notice
+
+
+module audix_interfaces {
+  module action {
+    struct MoveSegment_Goal {
+      float angle_deg;
+
+      float distance_m;
+
+      float heading_deg;
+
+      float timeout_s;
+    };
+    struct MoveSegment_Result {
+      boolean ok;
+
+      string result;
+
+      string message;
+
+      float forward_cm;
+
+      float strafe_cm;
+
+      float heading_deg;
+
+      string raw_json;
+    };
+    struct MoveSegment_Feedback {
+      float elapsed_s;
+
+      float forward_cm;
+
+      float strafe_cm;
+
+      float heading_deg;
+    };
+  };
+};

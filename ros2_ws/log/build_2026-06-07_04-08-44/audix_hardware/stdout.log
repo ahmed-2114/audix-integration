@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing audix_hardware.egg-info/PKG-INFO
+writing dependency_links to audix_hardware.egg-info/dependency_links.txt
+writing entry points to audix_hardware.egg-info/entry_points.txt
+writing requirements to audix_hardware.egg-info/requires.txt
+writing top-level names to audix_hardware.egg-info/top_level.txt
+reading manifest file 'audix_hardware.egg-info/SOURCES.txt'
+writing manifest file 'audix_hardware.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/python3.12/site-packages/audix-hardware.egg-link (link to .)
+Installing gpio_outputs_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/audix_hardware
+Installing ir_gpio_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_hardware/lib/audix_hardware
+
+Installed /home/ahmed/audix-integration/ros2_ws/build/audix_hardware
+running symlink_data

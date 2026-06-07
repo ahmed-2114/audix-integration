@@ -1,0 +1,14 @@
+{
+  "package_name": "audix_interfaces",
+  "non_idl_tuples": [
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:action/LiftMove.action",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:action/MoveSegment.action",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:msg/EspTelemetry.msg",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:msg/IrState.msg",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:srv/LiftMoveSteps.srv",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:srv/Move.srv",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:srv/RawCommand.srv",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:srv/SetTrafficLight.srv",
+    "/home/ahmed/audix-integration/ros2_ws/src/audix_interfaces:srv/TwistCommand.srv"
+  ]
+}

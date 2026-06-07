@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+audix_bringup/__init__.py
+audix_bringup.egg-info/PKG-INFO
+audix_bringup.egg-info/SOURCES.txt
+audix_bringup.egg-info/dependency_links.txt
+audix_bringup.egg-info/requires.txt
+audix_bringup.egg-info/top_level.txt
+audix_bringup.egg-info/zip-safe
+launch/audix.launch.py
+launch/audix_base.launch.py
+resource/audix_bringup

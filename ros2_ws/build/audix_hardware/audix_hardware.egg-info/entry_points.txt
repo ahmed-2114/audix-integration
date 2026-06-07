@@ -1,0 +1,3 @@
+[console_scripts]
+gpio_outputs_node = audix_hardware.gpio_outputs_node:main
+ir_gpio_node = audix_hardware.ir_gpio_node:main

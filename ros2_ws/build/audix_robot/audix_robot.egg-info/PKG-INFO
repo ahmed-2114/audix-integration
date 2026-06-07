@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: audix-robot
+Version: 0.1.0
+Summary: ROS 2 bridge nodes for the Audix robot.
+Maintainer: Audix Team
+Maintainer-email: audix@example.com
+License: MIT

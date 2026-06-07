@@ -1,0 +1,35 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from audix_interfaces/srv/Move.srv
+// generated code does not contain a copyright notice
+
+
+module audix_interfaces {
+  module srv {
+    struct Move_Request {
+      float angle_deg;
+
+      float distance_m;
+
+      float heading_deg;
+
+      float timeout_s;
+
+      boolean wait_for_done;
+    };
+    struct Move_Response {
+      boolean ok;
+
+      string result;
+
+      string message;
+
+      float forward_cm;
+
+      float strafe_cm;
+
+      float heading_deg;
+
+      string raw_json;
+    };
+  };
+};

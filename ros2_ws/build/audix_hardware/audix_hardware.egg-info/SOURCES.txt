@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+audix_hardware/__init__.py
+audix_hardware/gpio_outputs_node.py
+audix_hardware/ir_gpio_node.py
+audix_hardware.egg-info/PKG-INFO
+audix_hardware.egg-info/SOURCES.txt
+audix_hardware.egg-info/dependency_links.txt
+audix_hardware.egg-info/entry_points.txt
+audix_hardware.egg-info/requires.txt
+audix_hardware.egg-info/top_level.txt
+audix_hardware.egg-info/zip-safe
+resource/audix_hardware

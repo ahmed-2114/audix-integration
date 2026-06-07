@@ -1,0 +1,1 @@
+/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/rosidl_typesupport_fastrtps_c/audix_interfaces/msg/detail/esp_telemetry__rosidl_typesupport_fastrtps_c.h

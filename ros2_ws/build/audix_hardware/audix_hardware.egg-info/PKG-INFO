@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: audix-hardware
+Version: 0.1.0
+Summary: Raspberry Pi GPIO hardware nodes for the Audix robot.
+Maintainer: Audix Team
+Maintainer-email: audix@example.com
+License: MIT

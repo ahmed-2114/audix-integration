@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing audix_robot.egg-info/PKG-INFO
+writing dependency_links to audix_robot.egg-info/dependency_links.txt
+writing entry points to audix_robot.egg-info/entry_points.txt
+writing requirements to audix_robot.egg-info/requires.txt
+writing top-level names to audix_robot.egg-info/top_level.txt
+reading manifest file 'audix_robot.egg-info/SOURCES.txt'
+writing manifest file 'audix_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/python3.12/site-packages/audix-robot.egg-link (link to .)
+Installing esp_uart_bridge_node script to /home/ahmed/audix-integration/ros2_ws/install/audix_robot/lib/audix_robot
+
+Installed /home/ahmed/audix-integration/ros2_ws/build/audix_robot
+running symlink_data

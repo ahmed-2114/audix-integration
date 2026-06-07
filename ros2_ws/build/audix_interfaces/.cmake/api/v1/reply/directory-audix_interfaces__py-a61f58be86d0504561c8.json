@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "audix_interfaces__py",
+		"source" : "/home/ahmed/audix-integration/ros2_ws/build/audix_interfaces/audix_interfaces__py"
+	}
+}

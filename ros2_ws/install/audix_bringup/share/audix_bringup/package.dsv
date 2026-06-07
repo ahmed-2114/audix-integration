@@ -1,0 +1,9 @@
+source;share/audix_bringup/hook/pythonpath.ps1
+source;share/audix_bringup/hook/pythonpath.dsv
+source;share/audix_bringup/hook/pythonpath.sh
+source;share/audix_bringup/hook/ament_prefix_path.ps1
+source;share/audix_bringup/hook/ament_prefix_path.dsv
+source;share/audix_bringup/hook/ament_prefix_path.sh
+source;../../build/audix_bringup/share/audix_bringup/hook/pythonpath_develop.ps1
+source;../../build/audix_bringup/share/audix_bringup/hook/pythonpath_develop.dsv
+source;../../build/audix_bringup/share/audix_bringup/hook/pythonpath_develop.sh
